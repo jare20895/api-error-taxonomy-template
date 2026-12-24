@@ -1,0 +1,5 @@
+problem: not_snake: code must be UPPER_SNAKE_CASE
+problem: not_snake: http_status 200 is not a client or server error (4xx or 5xx)
+problem: not_snake: title is empty
+problem: NOT_FOUND: marked retryable but 404 does not usually succeed on retry
+problem: NOT_FOUND: code is used twice (entries 1 and 2)

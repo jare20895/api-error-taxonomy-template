@@ -1,0 +1,7 @@
+[
+  {"code": "VALIDATION_FAILED", "http_status": 422, "title": "Validation failed", "description": "One or more fields did not pass validation. The response lists the fields.", "retryable": false},
+  {"code": "NOT_FOUND", "http_status": 404, "title": "Not found", "description": "The resource does not exist or is not visible to the caller.", "retryable": false},
+  {"code": "RATE_LIMITED", "http_status": 429, "title": "Too many requests", "description": "The caller exceeded the rate limit. Wait for the Retry-After period.", "retryable": true},
+  {"code": "UPSTREAM_UNAVAILABLE", "http_status": 503, "title": "Dependency unavailable", "description": "A dependency is not responding. The request can be retried with backoff.", "retryable": true},
+  {"code": "INTERNAL_ERROR", "http_status": 500, "title": "Internal error", "description": "An unexpected error occurred. The request ID is in the response for support.", "retryable": false}
+]

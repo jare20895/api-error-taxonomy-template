@@ -1,0 +1,5 @@
+[
+  {"code": "not_snake", "http_status": 200, "title": "", "description": "Wrong status.", "retryable": false},
+  {"code": "NOT_FOUND", "http_status": 404, "title": "Not found", "description": "Retryable is wrong.", "retryable": true},
+  {"code": "NOT_FOUND", "http_status": 404, "title": "Not found again", "description": "Duplicate code.", "retryable": false}
+]
