@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-error-taxonomy-template"
+version = "0.1.0"
+description = "A template and checker for an API error code taxonomy: unique codes, HTTP status mapping, retry guidance, and a Markdown reference page."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Justin Are" }]
+requires-python = ">=3.11"
+keywords = ["api", "errors", "taxonomy", "template", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/jare20895/api-error-taxonomy-template"
+Issues = "https://github.com/jare20895/api-error-taxonomy-template/issues"
+
+[project.scripts]
+"api-error-taxonomy" = "api_error_taxonomy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
